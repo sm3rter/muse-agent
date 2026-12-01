@@ -1,0 +1,162 @@
+{"ts":1795923814160,"time":"2026-11-29 03:43:34","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":15}
+{"ts":1795928743188,"time":"2026-11-29 05:05:43","actor":"ui","action":"list","path":"project","ok":true,"ms":0,"count":10}
+{"ts":1795928745360,"time":"2026-11-29 05:05:45","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":15}
+{"ts":1795930291885,"time":"2026-11-29 05:31:31","actor":"ui","action":"list","path":"project","ok":true,"ms":0,"count":10}
+{"ts":1795930328801,"time":"2026-11-29 05:32:08","actor":"ui","action":"exec","path":"project","ok":true,"ms":1543,"shell":"powershell","cmd":"Invoke-WebRequest -Uri \"https://muse.ai/files/1524996424023886/2228571247771560/dvn97gapgsjnt8sce7z6r9xz/first-ac-scenes.zip\" -OutFile \"first-ac-scenes.zip\"","code":0}
+{"ts":1795930330424,"time":"2026-11-29 05:32:10","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":11}
+{"ts":1795930344064,"time":"2026-11-29 05:32:24","actor":"ui","action":"exec","path":"project","ok":true,"ms":279,"shell":"powershell","cmd":"(Get-Item first-ac-scenes.zip).Length","code":0}
+{"ts":1795930344411,"time":"2026-11-29 05:32:24","actor":"ui","action":"list","path":"project","ok":true,"ms":0,"count":11}
+{"ts":1795930387474,"time":"2026-11-29 05:33:07","actor":"ui","action":"exec","path":"project","ok":true,"ms":3945,"shell":"cmd","cmd":"tar -xf first-ac-scenes.zip && npx tsc --noEmit && npx remotion still src/index.ts FirstAC out/ac_s02.jpg --frame=220 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s02.jpg","code":2}
+{"ts":1795930391487,"time":"2026-11-29 05:33:11","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":11}
+{"ts":1795930609275,"time":"2026-11-29 05:36:49","actor":"ui","action":"exec","path":"project","ok":true,"ms":1527,"shell":"powershell","cmd":"Invoke-WebRequest -Uri \"https://muse.ai/files/1524996424023886/2054134848610233/o4r35bdzh3q4mb3kfjdzwkku/first-ac-plan.zip\" -OutFile \"first-ac-plan.zip\"","code":0}
+{"ts":1795930610870,"time":"2026-11-29 05:36:50","actor":"ui","action":"list","path":"project","ok":true,"ms":0,"count":12}
+{"ts":1795930622288,"time":"2026-11-29 05:37:02","actor":"ui","action":"exec","path":"project","ok":true,"ms":298,"shell":"powershell","cmd":"(Get-Item first-ac-plan.zip).Length","code":0}
+{"ts":1795930622660,"time":"2026-11-29 05:37:02","actor":"ui","action":"list","path":"project","ok":true,"ms":0,"count":12}
+{"ts":1795930667110,"time":"2026-11-29 05:37:47","actor":"ui","action":"exec","path":"project","ok":true,"ms":9519,"shell":"cmd","cmd":"tar -xf first-ac-plan.zip && npx tsc --noEmit && npx remotion still src/index.ts FirstAC out/ac_s02.jpg --frame=220 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s02.jpg","code":0}
+{"ts":1795930676726,"time":"2026-11-29 05:37:56","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795930770262,"time":"2026-11-29 05:39:30","actor":"ui","action":"exec","path":"project","ok":true,"ms":15508,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s01.jpg --frame=66 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s01.jpg && npx remotion still src/index.ts FirstAC out/ac_s03.jpg --frame=370 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s03.jpg && npx remotion still src/index.ts FirstAC out/ac_s04.jpg --frame=640 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s04.jpg","code":0}
+{"ts":1795930785853,"time":"2026-11-29 05:39:45","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795930841855,"time":"2026-11-29 05:40:41","actor":"ui","action":"exec","path":"project","ok":true,"ms":19536,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s05.jpg --frame=860 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s05.jpg && npx remotion still src/index.ts FirstAC out/ac_s06.jpg --frame=1210 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s06.jpg && npx remotion still src/index.ts FirstAC out/ac_s07.jpg --frame=1280 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s07.jpg","code":0}
+{"ts":1795930861474,"time":"2026-11-29 05:41:01","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795930910702,"time":"2026-11-29 05:41:50","actor":"ui","action":"exec","path":"project","ok":true,"ms":12707,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s08.jpg --frame=1480 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s08.jpg && npx remotion still src/index.ts FirstAC out/ac_s09.jpg --frame=1770 --scale=0.4 --gl=angle --timeout=240000 && python ..\\scripts\\analyze_pacing.py out/ac_s09.jpg","code":0}
+{"ts":1795930923490,"time":"2026-11-29 05:42:03","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795930993544,"time":"2026-11-29 05:43:13","actor":"ui","action":"exec","path":"project","ok":true,"ms":265,"shell":"cmd","cmd":"dir out\\ac_s01.jpg & python ..\\scripts\\analyze_pacing.py out/ac_s01.jpg","code":0}
+{"ts":1795930993892,"time":"2026-11-29 05:43:13","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795931012891,"time":"2026-11-29 05:43:32","actor":"ui","action":"exec","path":"project","ok":true,"ms":318,"shell":"powershell","cmd":"Get-ChildItem out\\ac_s*.jpg | Select-Object Name, Length","code":0}
+{"ts":1795931013282,"time":"2026-11-29 05:43:33","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795931021463,"time":"2026-11-29 05:43:41","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931161114,"time":"2026-11-29 05:46:01","actor":"ui","action":"exec","path":"","ok":true,"ms":36,"shell":"cmd","cmd":"cd project","code":0}
+{"ts":1795931161230,"time":"2026-11-29 05:46:01","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931168194,"time":"2026-11-29 05:46:08","actor":"ui","action":"exec","path":"","ok":false,"ms":0,"shell":"cmd","cmd":"cd project && python ..\\scripts\\analyze_pacing.py out/ac_s03.jpg && python ..\\scripts\\analyze_pacing.py out/ac_s04.jpg && python ..\\scripts\\analyze_pacing.py out/ac_s05.jpg && python ..\\scripts\\analyze_pacing.py out/ac_s06.jpg && python ..\\scripts\\analyze_pacing.py out/ac_s07.jpg && python ..\\scripts\\analyze_pacing.py out/ac_s08.jpg && python ..\\scripts\\analyze_pacing.py out/ac_s09.jpg","error":"blocked: moving above the current folder is not allowed"}
+{"ts":1795931177998,"time":"2026-11-29 05:46:17","actor":"ui","action":"exec","path":"","ok":true,"ms":1936,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s03.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s04.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s05.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s06.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s07.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s08.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s09.jpg","code":0}
+{"ts":1795931180017,"time":"2026-11-29 05:46:20","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931197272,"time":"2026-11-29 05:46:37","actor":"ui","action":"exec","path":"","ok":true,"ms":264,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s03.jpg","code":0}
+{"ts":1795931197620,"time":"2026-11-29 05:46:37","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931212019,"time":"2026-11-29 05:46:52","actor":"ui","action":"exec","path":"","ok":true,"ms":258,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s04.jpg","code":0}
+{"ts":1795931212343,"time":"2026-11-29 05:46:52","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931223969,"time":"2026-11-29 05:47:03","actor":"ui","action":"exec","path":"","ok":true,"ms":250,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s05.jpg","code":0}
+{"ts":1795931224285,"time":"2026-11-29 05:47:04","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931237138,"time":"2026-11-29 05:47:17","actor":"ui","action":"exec","path":"","ok":true,"ms":261,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s06.jpg","code":0}
+{"ts":1795931237480,"time":"2026-11-29 05:47:17","actor":"ui","action":"list","path":"","ok":true,"ms":0,"count":16}
+{"ts":1795931249739,"time":"2026-11-29 05:47:29","actor":"ui","action":"exec","path":"","ok":true,"ms":252,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s07.jpg","code":0}
+{"ts":1795931250073,"time":"2026-11-29 05:47:30","actor":"ui","action":"list","path":"","ok":true,"ms":0,"count":16}
+{"ts":1795931263186,"time":"2026-11-29 05:47:43","actor":"ui","action":"exec","path":"","ok":true,"ms":345,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s08.jpg","code":0}
+{"ts":1795931263598,"time":"2026-11-29 05:47:43","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931276369,"time":"2026-11-29 05:47:56","actor":"ui","action":"exec","path":"","ok":true,"ms":284,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s09.jpg","code":0}
+{"ts":1795931276720,"time":"2026-11-29 05:47:56","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795931282732,"time":"2026-11-29 05:48:02","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795931286162,"time":"2026-11-29 05:48:06","actor":"ui","action":"list","path":"project/out","ok":true,"ms":0,"count":9}
+{"ts":1795931290049,"time":"2026-11-29 05:48:10","actor":"ui","action":"raw","path":"project/out/ac_s01.jpg","ok":true,"ms":0,"bytes":24718}
+{"ts":1795931295678,"time":"2026-11-29 05:48:15","actor":"ui","action":"list","path":"project/out","ok":true,"ms":0,"count":9}
+{"ts":1795931296891,"time":"2026-11-29 05:48:16","actor":"ui","action":"raw","path":"project/out/ac_s02.jpg","ok":true,"ms":0,"bytes":37715}
+{"ts":1795931303458,"time":"2026-11-29 05:48:23","actor":"ui","action":"list","path":"project/out","ok":true,"ms":0,"count":9}
+{"ts":1795931304737,"time":"2026-11-29 05:48:24","actor":"ui","action":"raw","path":"project/out/ac_s05.jpg","ok":true,"ms":0,"bytes":25801}
+{"ts":1795931311460,"time":"2026-11-29 05:48:31","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":9}
+{"ts":1795931312754,"time":"2026-11-29 05:48:32","actor":"ui","action":"raw","path":"project/out/ac_s09.jpg","ok":true,"ms":0,"bytes":21462}
+{"ts":1795931318628,"time":"2026-11-29 05:48:38","actor":"ui","action":"list","path":"project/out","ok":true,"ms":0,"count":9}
+{"ts":1795931884087,"time":"2026-11-29 05:58:04","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":16}
+{"ts":1795931919146,"time":"2026-11-29 05:58:39","actor":"ui","action":"exec","path":"project","ok":true,"ms":1398,"shell":"powershell","cmd":"Invoke-WebRequest -Uri \"https://muse.ai/files/1524996424023886/2227762711958411/agcu8w3muq8wbh5n653ra69t/first-ac-brightness-fix.zip\" -OutFile \"first-ac-brightness-fix.zip\"","code":0}
+{"ts":1795931920623,"time":"2026-11-29 05:58:40","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795931935763,"time":"2026-11-29 05:58:55","actor":"ui","action":"exec","path":"project","ok":true,"ms":263,"shell":"powershell","cmd":"(Get-Item \"first-ac-brightness-fix.zip\").Length","code":0}
+{"ts":1795931936101,"time":"2026-11-29 05:58:56","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795931981950,"time":"2026-11-29 05:59:41","actor":"ui","action":"exec","path":"project","ok":true,"ms":8945,"shell":"cmd","cmd":"tar -xf first-ac-brightness-fix.zip && npx tsc --noEmit && npx remotion still src/index.ts FirstAC out/ac_s01b.jpg --frame=66 --scale=0.4 --gl=angle --timeout=240000","code":0}
+{"ts":1795931990992,"time":"2026-11-29 05:59:50","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795932050870,"time":"2026-11-29 06:00:50","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932065213,"time":"2026-11-29 06:01:05","actor":"ui","action":"exec","path":"","ok":true,"ms":253,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s01b.jpg","code":0}
+{"ts":1795932065533,"time":"2026-11-29 06:01:05","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932073920,"time":"2026-11-29 06:01:13","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795932078715,"time":"2026-11-29 06:01:18","actor":"ui","action":"exec","path":"project","ok":true,"ms":16150,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s04b.jpg --frame=640 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s05b.jpg --frame=860 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s06b.jpg --frame=1210 --scale=0.4 --gl=angle --timeout=240000","code":0}
+{"ts":1795932094949,"time":"2026-11-29 06:01:34","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795932150756,"time":"2026-11-29 06:02:30","actor":"ui","action":"exec","path":"project","ok":true,"ms":17854,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s07b.jpg --frame=1280 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s08b.jpg --frame=1480 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s09b.jpg --frame=1770 --scale=0.4 --gl=angle --timeout=240000","code":0}
+{"ts":1795932168708,"time":"2026-11-29 06:02:48","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795932219776,"time":"2026-11-29 06:03:39","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932223451,"time":"2026-11-29 06:03:43","actor":"ui","action":"exec","path":"","ok":true,"ms":1391,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s04b.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s05b.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s06b.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s07b.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s08b.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s09b.jpg","code":0}
+{"ts":1795932224923,"time":"2026-11-29 06:03:44","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932239542,"time":"2026-11-29 06:03:59","actor":"ui","action":"exec","path":"","ok":true,"ms":254,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s04b.jpg","code":0}
+{"ts":1795932239877,"time":"2026-11-29 06:03:59","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932254451,"time":"2026-11-29 06:04:14","actor":"ui","action":"exec","path":"","ok":true,"ms":256,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s05b.jpg","code":0}
+{"ts":1795932254773,"time":"2026-11-29 06:04:14","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932268916,"time":"2026-11-29 06:04:28","actor":"ui","action":"exec","path":"","ok":true,"ms":253,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s06b.jpg","code":0}
+{"ts":1795932269250,"time":"2026-11-29 06:04:29","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932282896,"time":"2026-11-29 06:04:42","actor":"ui","action":"exec","path":"","ok":true,"ms":263,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s07b.jpg","code":0}
+{"ts":1795932283226,"time":"2026-11-29 06:04:43","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932297660,"time":"2026-11-29 06:04:57","actor":"ui","action":"exec","path":"","ok":true,"ms":261,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s08b.jpg","code":0}
+{"ts":1795932297999,"time":"2026-11-29 06:04:57","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932311243,"time":"2026-11-29 06:05:11","actor":"ui","action":"exec","path":"","ok":true,"ms":257,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s09b.jpg","code":0}
+{"ts":1795932311581,"time":"2026-11-29 06:05:11","actor":"ui","action":"list","path":"","ok":true,"ms":0,"count":16}
+{"ts":1795932332368,"time":"2026-11-29 06:05:32","actor":"ui","action":"exec","path":"","ok":true,"ms":313,"shell":"powershell","cmd":"Get-ChildItem project\\out\\ac_s*b.jpg | Select-Object Name, Length","code":0}
+{"ts":1795932332748,"time":"2026-11-29 06:05:32","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795932338804,"time":"2026-11-29 06:05:38","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795932342441,"time":"2026-11-29 06:05:42","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":16}
+{"ts":1795933822361,"time":"2026-11-29 06:30:22","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":17}
+{"ts":1795933859877,"time":"2026-11-29 06:30:59","actor":"ui","action":"exec","path":"project","ok":true,"ms":1174,"shell":"powershell","cmd":"Invoke-WebRequest -Uri \"https://muse.ai/files/1524996424023886/1534672438522157/3lbudcji3y33dklms31tzvkj/first-ac-brightness-fix2.zip\" -OutFile \"first-ac-brightness-fix2.zip\"","code":0}
+{"ts":1795933861126,"time":"2026-11-29 06:31:01","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795933876917,"time":"2026-11-29 06:31:16","actor":"ui","action":"exec","path":"project","ok":true,"ms":256,"shell":"powershell","cmd":"(Get-Item \"first-ac-brightness-fix2.zip\").Length","code":0}
+{"ts":1795933877253,"time":"2026-11-29 06:31:17","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795933911599,"time":"2026-11-29 06:31:51","actor":"ui","action":"exec","path":"project","ok":true,"ms":9469,"shell":"cmd","cmd":"tar -xf first-ac-brightness-fix2.zip && npx tsc --noEmit && npx remotion still src/index.ts FirstAC out/ac_s01c.jpg --frame=66 --scale=0.4 --gl=angle --timeout=240000","code":0}
+{"ts":1795933921150,"time":"2026-11-29 06:32:01","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795933981435,"time":"2026-11-29 06:33:01","actor":"ui","action":"exec","path":"project","ok":true,"ms":17863,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s04c.jpg --frame=640 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s05c.jpg --frame=860 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s06c.jpg --frame=1210 --scale=0.4 --gl=angle --timeout=240000","code":0}
+{"ts":1795933999379,"time":"2026-11-29 06:33:19","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795934051403,"time":"2026-11-29 06:34:11","actor":"ui","action":"exec","path":"project","ok":true,"ms":18144,"shell":"cmd","cmd":"npx remotion still src/index.ts FirstAC out/ac_s07c.jpg --frame=1280 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s08c.jpg --frame=1480 --scale=0.4 --gl=angle --timeout=240000 && npx remotion still src/index.ts FirstAC out/ac_s09c.jpg --frame=1770 --scale=0.4 --gl=angle --timeout=240000","code":0}
+{"ts":1795934069629,"time":"2026-11-29 06:34:29","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795934125523,"time":"2026-11-29 06:35:25","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934130823,"time":"2026-11-29 06:35:30","actor":"ui","action":"exec","path":"","ok":true,"ms":1622,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s01c.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s04c.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s05c.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s06c.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s07c.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s08c.jpg && python scripts\\analyze_pacing.py project\\out\\ac_s09c.jpg","code":0}
+{"ts":1795934132524,"time":"2026-11-29 06:35:32","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934149159,"time":"2026-11-29 06:35:49","actor":"ui","action":"exec","path":"","ok":true,"ms":264,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s01c.jpg","code":0}
+{"ts":1795934149504,"time":"2026-11-29 06:35:49","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934163572,"time":"2026-11-29 06:36:03","actor":"ui","action":"exec","path":"","ok":true,"ms":290,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s04c.jpg","code":0}
+{"ts":1795934163929,"time":"2026-11-29 06:36:03","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934177637,"time":"2026-11-29 06:36:17","actor":"ui","action":"exec","path":"","ok":true,"ms":282,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s05c.jpg","code":0}
+{"ts":1795934177998,"time":"2026-11-29 06:36:17","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934192466,"time":"2026-11-29 06:36:32","actor":"ui","action":"exec","path":"","ok":true,"ms":260,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s06c.jpg","code":0}
+{"ts":1795934192793,"time":"2026-11-29 06:36:32","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934206516,"time":"2026-11-29 06:36:46","actor":"ui","action":"exec","path":"","ok":true,"ms":258,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s07c.jpg","code":0}
+{"ts":1795934206841,"time":"2026-11-29 06:36:46","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934222527,"time":"2026-11-29 06:37:02","actor":"ui","action":"exec","path":"","ok":true,"ms":285,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s08c.jpg","code":0}
+{"ts":1795934222879,"time":"2026-11-29 06:37:02","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934242613,"time":"2026-11-29 06:37:22","actor":"ui","action":"exec","path":"","ok":true,"ms":262,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s09c.jpg","code":0}
+{"ts":1795934242941,"time":"2026-11-29 06:37:22","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934262884,"time":"2026-11-29 06:37:42","actor":"ui","action":"exec","path":"","ok":true,"ms":304,"shell":"powershell","cmd":"Get-ChildItem project\\out\\ac_s*c.jpg | Select-Object Name, Length","code":0}
+{"ts":1795934263255,"time":"2026-11-29 06:37:43","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795934269589,"time":"2026-11-29 06:37:49","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795934275249,"time":"2026-11-29 06:37:55","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":23}
+{"ts":1795934280119,"time":"2026-11-29 06:38:00","actor":"ui","action":"raw","path":"project/out/ac_s02.jpg","ok":true,"ms":0,"bytes":37715}
+{"ts":1795934307177,"time":"2026-11-29 06:38:27","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":23}
+{"ts":1795935493445,"time":"2026-11-29 06:58:13","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":18}
+{"ts":1795935532891,"time":"2026-11-29 06:58:52","actor":"ui","action":"exec","path":"project","ok":true,"ms":1485,"shell":"powershell","cmd":"Invoke-WebRequest -Uri \"https://muse.ai/files/1524996424023886/2437239100346523/529bj4z2pjcmabigpz1cicis/first-ac-carrier-rebuild.zip\" -OutFile \"first-ac-carrier-rebuild.zip\"","code":0}
+{"ts":1795935534460,"time":"2026-11-29 06:58:54","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795935551435,"time":"2026-11-29 06:59:11","actor":"ui","action":"exec","path":"project","ok":true,"ms":594,"shell":"powershell","cmd":"(Get-Item \"first-ac-carrier-rebuild.zip\").Length","code":0}
+{"ts":1795935552259,"time":"2026-11-29 06:59:12","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795935589897,"time":"2026-11-29 06:59:49","actor":"ui","action":"exec","path":"project","ok":true,"ms":15266,"shell":"cmd","cmd":"tar -xf first-ac-carrier-rebuild.zip && npx tsc --noEmit && npx remotion still src/index.ts FirstAC out/ac_s02d.jpg --frame=220 --scale=0.5 --gl=angle --timeout=240000","code":0}
+{"ts":1795935605239,"time":"2026-11-29 07:00:05","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795935659655,"time":"2026-11-29 07:00:59","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795935672644,"time":"2026-11-29 07:01:12","actor":"ui","action":"exec","path":"","ok":true,"ms":349,"shell":"cmd","cmd":"python scripts\\analyze_pacing.py project\\out\\ac_s02d.jpg","code":0}
+{"ts":1795935673058,"time":"2026-11-29 07:01:13","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795935687900,"time":"2026-11-29 07:01:27","actor":"ui","action":"exec","path":"","ok":true,"ms":265,"shell":"powershell","cmd":"(Get-Item \"project\\out\\ac_s02d.jpg\").Length","code":0}
+{"ts":1795935688237,"time":"2026-11-29 07:01:28","actor":"ui","action":"list","path":"","ok":true,"ms":1,"count":16}
+{"ts":1795935693650,"time":"2026-11-29 07:01:33","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795935697341,"time":"2026-11-29 07:01:37","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":24}
+{"ts":1795935701435,"time":"2026-11-29 07:01:41","actor":"ui","action":"raw","path":"project/out/ac_s02d.jpg","ok":true,"ms":0,"bytes":49577}
+{"ts":1795935726359,"time":"2026-11-29 07:02:06","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":24}
+{"ts":1795936056703,"time":"2026-11-29 07:07:36","actor":"ui","action":"raw","path":"project/out/ac_s02d.jpg","ok":true,"ms":0,"bytes":49577}
+{"ts":1795936096426,"time":"2026-11-29 07:08:16","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":24}
+{"ts":1795936097796,"time":"2026-11-29 07:08:17","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795936126499,"time":"2026-11-29 07:08:46","actor":"ui","action":"exec","path":"project","ok":true,"ms":23342,"shell":"cmd","cmd":"npx remotion render src/index.ts FirstAC out/ac_s02_preview.mp4 --frames=133-309 --scale=0.5 --gl=angle --timeout=300000","code":0}
+{"ts":1795936149923,"time":"2026-11-29 07:09:09","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795936208913,"time":"2026-11-29 07:10:08","actor":"ui","action":"exec","path":"project","ok":true,"ms":649,"shell":"powershell","cmd":"(Get-Item \"out\\ac_s02_preview.mp4\").Length","code":0}
+{"ts":1795936209650,"time":"2026-11-29 07:10:09","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795936215977,"time":"2026-11-29 07:10:15","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":25}
+{"ts":1795936228856,"time":"2026-11-29 07:10:28","actor":"ui","action":"raw","path":"project/out/ac_s02_preview.mp4","ok":true,"ms":2,"bytes":1757712}
+{"ts":1795936257635,"time":"2026-11-29 07:10:57","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":25}
+{"ts":1795936379033,"time":"2026-11-29 07:12:59","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":25}
+{"ts":1795936483185,"time":"2026-11-29 07:14:43","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795936511829,"time":"2026-11-29 07:15:11","actor":"ui","action":"exec","path":"project","ok":true,"ms":236378,"shell":"cmd","cmd":"npx remotion render src/index.ts FirstAC out/ac_full_preview.mp4 --scale=0.5 --gl=angle --timeout=600000","code":0}
+{"ts":1795936748305,"time":"2026-11-29 07:19:08","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795936777524,"time":"2026-11-29 07:19:37","actor":"ui","action":"exec","path":"project","ok":true,"ms":600,"shell":"powershell","cmd":"(Get-Item \"out\\ac_full_preview.mp4\").Length","code":0}
+{"ts":1795936778352,"time":"2026-11-29 07:19:38","actor":"ui","action":"list","path":"project","ok":true,"ms":1,"count":19}
+{"ts":1795936784821,"time":"2026-11-29 07:19:44","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":26}
+{"ts":1795936790940,"time":"2026-11-29 07:19:50","actor":"ui","action":"raw","path":"project/out/ac_s02_preview.mp4","ok":true,"ms":4,"bytes":1757712}
+{"ts":1795936790946,"time":"2026-11-29 07:19:50","actor":"ui","action":"raw","path":"project/out/ac_s02_preview.mp4","ok":true,"ms":4,"bytes":1757712}
+{"ts":1795936794743,"time":"2026-11-29 07:19:54","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":26}
+{"ts":1795936801781,"time":"2026-11-29 07:20:01","actor":"ui","action":"raw","path":"project/out/ac_full_preview.mp4","ok":true,"ms":3398,"bytes":11647406}
+{"ts":1795936895600,"time":"2026-11-29 07:21:35","actor":"ui","action":"list","path":"project/out","ok":true,"ms":1,"count":26}
