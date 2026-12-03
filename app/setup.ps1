@@ -41,12 +41,22 @@ try {
         Expand-Archive -Path $file -DestinationPath $dest -Force
         Remove-Item $file -Force
 
+        # Keep only what Muse Agent runs: php.exe, php8.dll and the zip extension (the only one php.ini enables below).
+        # Development files, debugger, CGI binary, sample configs and every other extension are not used.
+        foreach ($d in 'dev', 'extras', 'lib') { Remove-Item -LiteralPath (Join-Path $dest $d) -Recurse -Force -ErrorAction SilentlyContinue }
+        foreach ($f in 'php-cgi.exe', 'php-win.exe', 'phpdbg.exe', 'php8phpdbg.dll', 'deplister.exe', 'phar.phar.bat', 'pharcommand.phar', 'news.txt', 'snapshot.txt', 'README.md', 'readme-redist-bins.txt', 'php.ini-production') {
+            Remove-Item -LiteralPath (Join-Path $dest $f) -Force -ErrorAction SilentlyContinue
+        }
+        Get-ChildItem -LiteralPath $dest -Filter '*.lib' -File -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue
+        Get-ChildItem -LiteralPath (Join-Path $dest 'ext') -Filter '*.dll' -File -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne 'php_zip.dll' } | Remove-Item -Force -ErrorAction SilentlyContinue
+
         $dev = Join-Path $dest 'php.ini-development'
         $ini = Join-Path $dest 'php.ini'
         $text = [IO.File]::ReadAllText($dev)
         $text = [regex]::Replace($text, '(?m)^;\s*extension_dir\s*=\s*"ext"', 'extension_dir = "ext"')
         $text = [regex]::Replace($text, '(?m)^;\s*extension\s*=\s*zip\s*$', 'extension=zip')
         [IO.File]::WriteAllText($ini, $text, (New-Object Text.UTF8Encoding $false))
+        Remove-Item -LiteralPath $dev -Force -ErrorAction SilentlyContinue
         Write-Host '  setup  PHP is ready in the php folder' -ForegroundColor Green
         exit 0
     }

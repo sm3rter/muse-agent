@@ -1,0 +1,39 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  smoke:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: zip
+      - run: php -l app/server.php
+      - run: php tests/smoke.php
+
+  # Runs the same download and trim that run.bat does on a clean Windows machine,
+  # then runs the smoke test with that portable PHP.
+  windows-bootstrap:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download portable PHP (app/setup.ps1)
+        shell: powershell
+        run: ./app/setup.ps1 php
+      - name: PHP starts and loads zip
+        shell: cmd
+        run: app\php\php.exe -r "exit(class_exists('ZipArchive')?0:1);"
+      - name: Size of the trimmed PHP
+        shell: powershell
+        run: '"{0:N1} MB" -f ((Get-ChildItem app/php -Recurse -File | Measure-Object Length -Sum).Sum / 1MB)'
+      - name: Smoke test with the downloaded PHP
+        shell: cmd
+        run: app\php\php.exe tests\smoke.php

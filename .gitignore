@@ -1,0 +1,7 @@
+# downloaded or created on the user's machine, never committed
+/app/php/
+/app/logs/
+/app/config.txt
+/app/network.on
+/*.lnk
+/*.dll
