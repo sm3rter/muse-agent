@@ -2,8 +2,9 @@
 declare(strict_types=1);
 set_time_limit(0);
 
-const DEFAULT_TZ = 'Africa/Cairo';
+const DEFAULT_TZ = 'UTC'; // override with the MUSE_TZ environment variable, for example Africa/Cairo
 const SEP = DIRECTORY_SEPARATOR;
+const CHUNK = 4 * 1024 * 1024; // max bytes per video/audio range answer, keeps a one-request-at-a-time server free
 const MIME = [
     'png' => 'image/png', 'jpg' => 'image/jpeg', 'jpeg' => 'image/jpeg', 'gif' => 'image/gif', 'webp' => 'image/webp',
     'svg' => 'image/svg+xml', 'bmp' => 'image/bmp', 'ico' => 'image/x-icon', 'avif' => 'image/avif',
@@ -17,7 +18,7 @@ const MIME = [
 const STORED = ['zip', 'mp4', 'm4v', 'mov', 'mkv', 'webm', 'jpg', 'jpeg', 'png', 'gif', 'webp', 'avif', 'mp3', 'm4a', 'aac', 'ogg', 'flac', '7z', 'rar', 'gz'];
 const ENV_OK = ['cd', 'errorlevel', 'date', 'time', 'random', 'computername', 'username', 'os', 'processor_architecture', 'number_of_processors'];
 
-date_default_timezone_set(ini_get('date.timezone') ?: DEFAULT_TZ);
+date_default_timezone_set(getenv('MUSE_TZ') ?: (ini_get('date.timezone') ?: DEFAULT_TZ));
 $WIN = SEP === '\\';
 $L = null;
 
@@ -34,6 +35,7 @@ function fail(int $code, string $msg)
 function out($d)
 {
     header('Content-Type: application/json; charset=utf-8');
+    header('Cache-Control: no-store');
     echo json_encode($d, JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE);
     exit;
 }
@@ -68,7 +70,8 @@ function sendStatic(string $f, bool $csp): void
     header('Cache-Control: no-cache');
     header('X-Content-Type-Options: nosniff');
     if ($csp) header('Permissions-Policy: geolocation=(), camera=(), microphone=(), notifications=(), clipboard-read=(), payment=(), usb=(), serial=(), midi=(), display-capture=()');
-    if ($csp) header("Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; style-src 'self' 'unsafe-inline'");
+    if ($csp) header("Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; frame-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'; frame-ancestors 'self'");
+    if ($csp) header('Referrer-Policy: no-referrer');
     if (($_SERVER['HTTP_IF_NONE_MATCH'] ?? '') === $etag) {
         http_response_code(304);
         exit;
@@ -153,6 +156,7 @@ function rp(string $r, bool $mustExist = true, bool $deep = false): string
     if ($tail) {
         if ($mustExist) fail(404, 'not found');
         if (!$deep && count($tail) > 1) fail(404, 'parent folder is missing');
+        if (is_link($real . SEP . end($tail))) fail(403, 'broken link');
         $real .= SEP . implode(SEP, array_reverse($tail));
     }
     return $real;
@@ -246,6 +250,7 @@ function serve(string $f, bool $dl): void
             header("Content-Range: bytes */$size");
             exit;
         }
+        if (str_starts_with($mime, 'video/') || str_starts_with($mime, 'audio/')) $end = min($end, $start + CHUNK - 1);
         $code = 206;
     }
     http_response_code($code);
@@ -688,7 +693,7 @@ switch ($action) {
         foreach ((array)$F['name'] as $i => $name) {
             if ($F['error'][$i] !== UPLOAD_ERR_OK) fail(400, "upload failed for $name, code {$F['error'][$i]}");
             $t = uniquePath($d . SEP . cleanName($name));
-            move_uploaded_file($F['tmp_name'][$i], $t);
+            if (!move_uploaded_file($F['tmp_name'][$i], $t)) fail(500, "could not save $name");
             $saved[] = basename($t);
         }
         $L['files'] = $saved;
