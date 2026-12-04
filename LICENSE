@@ -1,0 +1,39 @@
+Muse Agent Non-Commercial License
+
+Copyright (c) 2026 Ahmed Emad (github.com/sm3rter)
+
+Permission is granted, free of charge, to any person who obtains a copy of
+this software and its documentation (the "Software") to use, copy, modify
+and share the Software for non-commercial purposes only, under these
+conditions.
+
+1. Non-commercial use only. You may not sell the Software or a modified
+   version of it, include it in a product or service that is sold, rented
+   or supported by advertising, or use it in a business or for paid work.
+   Personal use, study, research, hobby projects, and use by schools and
+   non-profit organizations are non-commercial.
+
+2. Attribution. Keep this notice, the name Ahmed Emad and the link
+   github.com/sm3rter in every copy and in every modified version. If you
+   change the Software, say so.
+
+3. Same terms. Copies and modified versions you share must be shared free
+   of charge under this same license.
+
+4. Commercial use. Any use that is not allowed above needs written
+   permission from the author. Contact the author through github.com/sm3rter.
+
+5. Third party components. The PHP runtime in the app/php folder is not part
+   of the Software and is not covered by this license. It keeps its own
+   license, see app/php/license.txt. The Muse browser extension is a separate
+   product that is not part of the Software and is not affiliated with it.
+
+6. Termination. If you break these conditions, your permission ends
+   automatically.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

@@ -1,0 +1,5 @@
+folder=W:\test
+port=8080
+network=off
+browser=auto
+window=hidden
